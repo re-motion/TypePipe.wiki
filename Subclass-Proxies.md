@@ -1,5 +1,3 @@
-# Subclass Proxies
-
 Types derived from the classes to be extended, whose instances stand in for objects of the original classes.
 
 See also:
